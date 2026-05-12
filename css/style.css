@@ -1,0 +1,119 @@
+#container {
+	margin: 0 auto;
+	width: 1000px;
+	font-family: Arial, sans-serif;
+	background: #f4f6f9;
+}
+
+#banner {
+	height: 120px;
+	background: #2c7be5; /* xanh dương */
+	color: white;
+	text-align: center;
+	line-height: 120px;
+	font-size: 26px;
+	font-weight: bold;
+}
+
+#main {
+	overflow: hidden;
+	min-height: 500px;
+}
+
+#left {
+	float: left;
+	width: 180px;
+	background: #ffffff;
+	padding: 10px;
+	border-right: 1px solid #ddd;
+}
+
+#left p {
+	margin: 10px 0;
+}
+
+#left a {
+	text-decoration: none;
+	color: #333;
+}
+
+#left a:hover {
+	color: #2c7be5;
+}
+
+#right {
+	float: right;
+	width: 800px;
+	background: #ffffff;
+	padding: 10px;
+}
+
+#footer {
+	clear: both;
+	height: 80px;
+	background: #2c7be5;
+	color: white;
+	text-align: center;
+	line-height: 80px;
+	margin-top: 10px;
+}
+
+/* ===== SẢN PHẨM ===== */
+
+#sanpham {
+	float: left;
+	width: 180px;
+	margin: 10px;
+	border: 1px solid #ddd;
+	padding: 8px;
+	background: #fff;
+	border-radius: 6px;
+}
+
+#sanpham:hover {
+	box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#sanpham_ten {
+	text-align: center;
+	font-weight: bold;
+	margin-bottom: 5px;
+}
+
+#sanpham_ten a {
+	text-decoration: none;
+	color: #333;
+}
+
+#sanpham_ten a:hover {
+	color: #2c7be5;
+}
+
+#sanpham_hinh {
+	text-align: center;
+	margin-bottom: 5px;
+}
+
+#sanpham_gia {
+	text-align: center;
+	color: #e74c3c; /* đỏ nhẹ */
+	font-weight: bold;
+}
+
+/* ===== BẢNG ===== */
+
+table {
+	border-collapse: collapse;
+	width: 100%;
+	background: white;
+}
+
+table td, table th {
+	border: 1px solid #ddd;
+	padding: 6px;
+}
+
+table th {
+	background: #2c7be5;
+	color: white;
+}
